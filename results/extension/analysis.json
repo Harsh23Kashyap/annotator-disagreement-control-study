@@ -1,0 +1,121 @@
+{
+ "n_datasets": 18,
+ "primary": {
+  "endpoint": "NUTMEG minus per-subpopulation MACE, minority accuracy on items with a minority annotator",
+  "per_dataset": [
+   -0.0029239766081871066,
+   -0.0029239766081871066,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   -0.005813953488372103,
+   -0.008720930232558155,
+   -0.011627906976744096,
+   -0.008720930232558155,
+   -0.0029069767441860517,
+   -0.008720930232558155,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "interval": {
+   "n": 18,
+   "mean": -0.0029088656179639405,
+   "sd": 0.003988342978121208,
+   "lo": -0.0048922219202142715,
+   "hi": -0.0009255093157136099,
+   "half_width": 0.0019833563022503306
+  },
+  "n_discordant_items": 22,
+  "decision": "tie: interval inside the equivalence margin",
+  "margin": 0.02,
+  "precision_floor": 0.01,
+  "n_needed_for_floor_at_this_sd": 3
+ },
+ "mechanism_check": {
+  "median_competence_r": 0.9469380905875627,
+  "min_competence_r": 0.8765788491020939,
+  "holds": true
+ },
+ "paper_ordering": {
+  "n_datasets_checked": 9,
+  "n_hold": 9,
+  "rule": "NUTMEG minority accuracy above MACE and majority vote at divisiveness >= 0.6"
+ },
+ "secondary": {
+  "unobserved_minority_accuracy": {
+   "nutmeg": 0.5,
+   "per_group_mace": 0.4989316239316239,
+   "mace": 0.4989316239316239,
+   "majority_vote": 0.5021367521367521
+  },
+  "nutmeg_unobserved_modal_label_share": {
+   "mean": 1.0,
+   "min": 1.0
+  },
+  "by_divisiveness": {
+   "0.0": {
+    "nutmeg_minority_all": 0.8140000000000001,
+    "per_group_mace_minority_all": 0.9773333333333333,
+    "nutmeg_minority_unobserved": 0.47739335434312974,
+    "per_group_mace_minority_unobserved": 0.9978632478632479,
+    "n": 3
+   },
+   "0.2": {
+    "nutmeg_minority_all": 0.8173333333333334,
+    "per_group_mace_minority_all": 0.9193333333333333,
+    "nutmeg_minority_unobserved": 0.49269211574234034,
+    "per_group_mace_minority_unobserved": 0.8123917663933997,
+    "n": 3
+   },
+   "0.4": {
+    "nutmeg_minority_all": 0.8166666666666668,
+    "per_group_mace_minority_all": 0.8613333333333334,
+    "nutmeg_minority_unobserved": 0.49269211574234034,
+    "per_group_mace_minority_unobserved": 0.6270003804099353,
+    "n": 3
+   },
+   "0.6": {
+    "nutmeg_minority_all": 0.8213333333333334,
+    "per_group_mace_minority_all": 0.7813333333333334,
+    "nutmeg_minority_unobserved": 0.5073078842576596,
+    "per_group_mace_minority_unobserved": 0.37086286745331254,
+    "n": 3
+   },
+   "0.8": {
+    "nutmeg_minority_all": 0.8220000000000001,
+    "per_group_mace_minority_all": 0.7233333333333333,
+    "nutmeg_minority_unobserved": 0.5073078842576596,
+    "per_group_mace_minority_unobserved": 0.18547148146984815,
+    "n": 3
+   },
+   "1.0": {
+    "nutmeg_minority_all": 0.8266666666666667,
+    "per_group_mace_minority_all": 0.6653333333333333,
+    "nutmeg_minority_unobserved": 0.5226066456568702,
+    "per_group_mace_minority_unobserved": 0.0,
+    "n": 3
+   }
+  },
+  "majority_accuracy_difference": {
+   "n": 18,
+   "mean": -0.00033333333333333365,
+   "sd": 0.0021962534944228807,
+   "lo": -0.0014255045015097712,
+   "hi": 0.0007588378348431038,
+   "half_width": 0.0010921711681764375
+  },
+  "competence_vs_truth_difference": {
+   "n": 12,
+   "mean": -0.0820978912176308,
+   "sd": 0.03430963548638243,
+   "lo": -0.10389719358895574,
+   "hi": -0.06029858884630584,
+   "half_width": 0.021799302371324956
+  }
+ }
+}

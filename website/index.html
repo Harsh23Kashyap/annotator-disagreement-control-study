@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <meta name="color-scheme" content="light dark">
+  <title>NUTMEG against MACE fitted per subpopulation: an independent study</title>
+  <meta name="description" content="An independent rerun of NUTMEG's synthetic Experiment 1, a test against MACE fitted separately on each annotator subpopulation, and a case explorer over the datasets of the run.">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <main id="main">
+    <section class="first" aria-labelledby="question">
+      <div class="first-text">
+        <p class="kicker">An independent study of NUTMEG by Ivey, Gauch and Jurgens (arXiv 2507.18890)</p>
+        <h1 id="question">When two groups of annotators disagree, can a label model keep the minority group's labels and still discount spammers?</h1>
+        <p class="lede">What the paper showed: NUTMEG is a Bayesian model that knows which subpopulation each annotator belongs to. It estimates one true label per subpopulation for every item, and how likely each annotator is to label at random. In the paper's synthetic Experiment 1, methods that infer one label per item stay accurate for the majority group, but their accuracy on the minority group's labels falls as more items split the two groups; NUTMEG recovers both.</p>
+        <p>Our rerun of that experiment found the paper's ordering: over all items, NUTMEG's minority accuracy exceeded both MACE's and majority vote's on 9 of 9 datasets at divisiveness 0.6 or more.</p>
+      </div>
+      <aside class="card" aria-labelledby="card-title">
+        <h2 id="card-title">Our test, on items with at least one minority annotator</h2>
+        <p class="finding">NUTMEG tied MACE fitted separately on each subpopulation. The difference in minority accuracy averaged -0.0029 over 18 datasets, with a 95% interval of -0.0049 to -0.0009, inside the registered 0.02 margin.</p>
+        <p>Control: the same annotations, subpopulation labels and annotator model, with each subpopulation fitted alone. It was ahead on 8 of 18 datasets, equal on 10 of 18 and behind on 0 of 18.</p>
+        <div id="example" class="example"><p>Loading the saved example</p></div>
+        <p class="action-row"><a class="action" href="#explorer-title">Inspect all 18 datasets</a></p>
+      </aside>
+    </section>
+
+    <section class="part" aria-labelledby="paper-title">
+      <h2 id="paper-title">The paper: what NUTMEG sets out to do</h2>
+      <p>Annotators often disagree for a reason: people from different groups can read the same text differently. Majority vote and MACE infer one label per item, so a minority group's view is treated like the noise from annotators who label at random. NUTMEG is built to keep the two apart.</p>
+      <h3>Method in plain terms</h3>
+      <p>Each item has one true label per subpopulation. On each item, an annotator either gives the true label of their own subpopulation or labels from a spam distribution of their own, with a spam probability the model estimates for each annotator. Fitting the labels and the spam probabilities together means a minority label backed by reliable annotators is kept instead of outvoted.</p>
+      <h3>Experiment 1, the part this study reran</h3>
+      <p>Synthetic data from the paper's released generator: 120 annotators in a majority group and 30 in a minority group, and 500 items with 2 labels. Two settings vary: the spam rate, and the divisiveness, the share of items on which the two groups hold different true labels. The paper's grid has 66 cells.</p>
+    </section>
+
+    <details class="part" open>
+      <summary><h2 id="repro-title">Reproduction: Experiment 1 on 18 of the paper's 66 grid cells</h2></summary>
+      <p>We ran the released code unmodified on 3 spam rates (0, 0.1 and 0.25) by 6 divisiveness levels (0 to 1.0 in steps of 0.2), one synthetic dataset per cell, each with 500 items, 2 labels and 2 groups of 120 and 30 annotators.</p>
+      <h3>How close we came</h3>
+      <p>Before the protocol was sealed, 35 of 36 comparisons with the paper's released figure data on 6 development datasets were within 0.06, and the largest gap was 0.068. In the sealed run, over all items, NUTMEG's minority accuracy exceeded both MACE's and majority vote's on 9 of 9 datasets at divisiveness 0.6 or more, the ordering the paper reports.</p>
+    </details>
+
+    <details class="part" open>
+      <summary><h2 id="extension-title">Extension: NUTMEG against MACE fitted per subpopulation</h2></summary>
+      <p>Our question: does NUTMEG need to model the subpopulations jointly? The control fits MACE separately on each subpopulation's annotations, with the same annotator model and priors. The test was registered before the run: a tie if the 95% interval of the difference lies inside a margin of 0.02, with a precision floor of 0.01 on the interval's half-width.</p>
+      <h3>Minority accuracy on items with at least one minority annotator</h3>
+      <p>These are 342 to 345 of the 500 items in each dataset. NUTMEG's minority accuracy minus the control's averaged -0.0029 over 18 datasets, with a 95% t-interval of -0.0049 to -0.0009. The half-width is 0.0020, under the floor of 0.01, and the interval lies inside the 0.02 margin, so the registered decision is a tie.</p>
+      <p>The interval sits below zero. The control was ahead on 8 of 18 datasets (6 of 6 at spam rate 0.25, 2 of 6 at spam rate 0.1), equal on 10 of 18 (6 of 6 at spam rate 0) and behind on 0 of 18. Across the 18 datasets, 22 items had exactly one of the two methods right, NUTMEG alone on 2 and the control alone on 20. That is under the registered floor of 30 such items for a directional claim, so this run does not say either method is better.</p>
+      <h3>Annotator competence estimates, one correlation per dataset</h3>
+      <p>The Pearson correlation between the two fits' annotator competence had a median of 0.947 over 18 datasets (registered threshold 0.9) and a minimum of 0.877, at spam rate 0.1 and divisiveness 0.2. Against the true competence, on the 12 datasets where it varies, NUTMEG's correlation minus the control's averaged -0.082, with a 95% interval of -0.104 to -0.060.</p>
+      <h3>Majority accuracy over all 500 items</h3>
+      <p>NUTMEG minus the control: mean -0.0003, 95% interval -0.0014 to 0.0008, over 18 datasets.</p>
+    </details>
+
+    <details class="part" open>
+      <summary><h2 id="all-items-title">All 500 items, including those no minority annotator labelled</h2></summary>
+      <p>In every dataset, 155 to 158 of the 500 items had no minority annotator. The two methods fill in the minority label for these items by different rules, so this part compares two setups, not the method as the paper describes it.</p>
+      <h3>Items no minority annotator labelled</h3>
+      <p>The released NUTMEG code gave its most common label to every such item in 18 of 18 datasets. Minority accuracy on these items was 0.500 for NUTMEG, 0.499 for the per-subpopulation fit, 0.499 for MACE and 0.502 for majority vote. The per-subpopulation fit takes the majority group's label on these items.</p>
+      <p>The cause, found by reading the released code (an authored diagnostic): in predict_unobserved_instances, the presence test checks an integer index against the subpopulation names, which are strings in Experiment 1, so every such item gets the first label. Section 3 of the paper describes imputing these labels, so in this setup the released code and the described method differ.</p>
+      <h3>Minority accuracy over all 500 items, by divisiveness</h3>
+      <figure class="chart-figure">
+        <div id="chart" class="chart scroll-region" role="region" aria-label="Chart: minority accuracy over all 500 items by divisiveness" tabindex="0"></div>
+        <figcaption>Mean of 3 datasets per divisiveness level. Round markers and a solid line: NUTMEG. Square markers and a dashed line: MACE fitted per subpopulation.</figcaption>
+      </figure>
+      <p>Over all items, the per-subpopulation fit's minority accuracy falls from 0.977 at divisiveness 0 to 0.665 at divisiveness 1.0, while NUTMEG's stays between 0.814 and 0.827. NUTMEG is ahead at divisiveness 0.6, 0.8 and 1.0 (0.821, 0.822 and 0.827 against 0.781, 0.723 and 0.665) and behind at 0, 0.2 and 0.4. In this setup, its advantage over all items at high divisiveness comes from the items without a minority annotator.</p>
+      <details class="inner">
+        <summary>Chart values as a table</summary>
+        <div id="chart-table"></div>
+      </details>
+    </details>
+
+    <details class="part" id="explorer" open>
+      <summary><h2 id="explorer-title">Case explorer: the 18 datasets of the sealed run</h2></summary>
+      <p id="status" role="status" aria-live="polite" aria-busy="true">Loading saved results</p>
+      <div id="error" class="error" hidden>
+        <p>The saved results could not be loaded, so the case explorer and the chart are empty. The text above does not depend on them.</p>
+        <button id="retry" type="button">Retry</button>
+      </div>
+      <div id="app" hidden></div>
+    </details>
+
+    <details class="part">
+      <summary><h2 id="methods-title">Methods and limits</h2></summary>
+      <h3>How the run was checked</h3>
+      <ul>
+        <li>18 of 18 datasets exited 0 and none reached the 3600 s timeout; 18 of 18 receipts carry one numpy RuntimeWarning (invalid value in divide) from nutmeg.py line 546.</li>
+        <li>On the first dataset, 10 restarts gave the same NUTMEG labels as 1 restart.</li>
+        <li>A validator that imports no producer code recomputed every reported value from the 18 dataset records and matched the analysis to 1e-12; 25 of 25 checks passed and 10 of 10 planted corruptions were rejected.</li>
+        <li>A clean rerun on the same machine and locked environment found 0 differences over 740 dataset fields and 85 analysis fields.</li>
+      </ul>
+      <h3>Limits</h3>
+      <ul>
+        <li>The design covers 18 of the paper's 66 grid cells, one synthetic dataset each, drawn from NUTMEG's own generative story. Real data such as POPQUORN was not tested.</li>
+        <li>The validation works on counts, not per-item labels, because the experiment script saves no per-item predictions.</li>
+        <li>The rerun was on the same machine only.</li>
+        <li>BCC and LFC could not be rebuilt from the repository and D&amp;S was not reimplemented, so they are not compared.</li>
+      </ul>
+    </details>
+
+    <details class="part">
+      <summary><h2 id="evidence-title">Evidence: every claim on this page</h2></summary>
+      <p>Each claim with its evidence label, read from the study's claims file. Every number on the page comes from one of these claims, apart from the paper's arXiv number and license version.</p>
+      <div id="evidence"></div>
+    </details>
+
+    <details class="part">
+      <summary><h2 id="sources-title">Sources and licenses</h2></summary>
+      <ul>
+        <li>Paper: Jonathan Ivey, Susan Gauch and David Jurgens, NUTMEG: Separating Signal From Noise in Annotator Disagreement, arXiv 2507.18890v1, CC BY 4.0: <a href="https://arxiv.org/abs/2507.18890v1">arxiv.org/abs/2507.18890v1</a></li>
+        <li>Code: <a href="https://github.com/jonathanivey/NUTMEG">github.com/jonathanivey/NUTMEG</a> at commit 42613c0, MIT License, by Jonathan Ivey. It was run unmodified, and none of it is copied into this site.</li>
+        <li>Design review: the signs list from Unslop by Damir Sokolovsky, CC BY 4.0, commit 620163e.</li>
+      </ul>
+    </details>
+  </main>
+  <footer>
+    <p>Built by Harsh Kashyap.</p>
+    <p>An independent study of NUTMEG: Separating Signal From Noise in Annotator Disagreement; not affiliated with or endorsed by its authors.</p>
+  </footer>
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>

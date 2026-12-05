@@ -1,0 +1,28 @@
+{
+ "started": "2026-12-02T01:16:27+0530",
+ "finished": "2026-12-02T01:18:50+0530",
+ "n_jobs": 18,
+ "restarts": 1,
+ "iters": 1000,
+ "failed": [],
+ "outputs": [
+  "results/extension/datasets/s0_d0_seed1.json",
+  "results/extension/datasets/s0_d0.2_seed1.json",
+  "results/extension/datasets/s0_d0.4_seed1.json",
+  "results/extension/datasets/s0_d0.6_seed1.json",
+  "results/extension/datasets/s0_d0.8_seed1.json",
+  "results/extension/datasets/s0_d1_seed1.json",
+  "results/extension/datasets/s0.1_d0_seed1.json",
+  "results/extension/datasets/s0.1_d0.2_seed1.json",
+  "results/extension/datasets/s0.1_d0.4_seed1.json",
+  "results/extension/datasets/s0.1_d0.6_seed1.json",
+  "results/extension/datasets/s0.1_d0.8_seed1.json",
+  "results/extension/datasets/s0.1_d1_seed1.json",
+  "results/extension/datasets/s0.25_d0_seed1.json",
+  "results/extension/datasets/s0.25_d0.2_seed1.json",
+  "results/extension/datasets/s0.25_d0.4_seed1.json",
+  "results/extension/datasets/s0.25_d0.6_seed1.json",
+  "results/extension/datasets/s0.25_d0.8_seed1.json",
+  "results/extension/datasets/s0.25_d1_seed1.json"
+ ]
+}

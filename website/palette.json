@@ -1,0 +1,32 @@
+{
+ "pairs": [
+  {"name": "light text on page", "fg": "#1d2321", "bg": "#f3f5f2", "kind": "text"},
+  {"name": "light text on surface", "fg": "#1d2321", "bg": "#fbfcfa", "kind": "text"},
+  {"name": "light secondary text on page", "fg": "#434d49", "bg": "#f3f5f2", "kind": "text"},
+  {"name": "light secondary text on surface", "fg": "#434d49", "bg": "#fbfcfa", "kind": "text"},
+  {"name": "light muted text on page", "fg": "#59635f", "bg": "#f3f5f2", "kind": "text"},
+  {"name": "light muted text on surface", "fg": "#59635f", "bg": "#fbfcfa", "kind": "text"},
+  {"name": "light accent text on page", "fg": "#822b6b", "bg": "#f3f5f2", "kind": "text"},
+  {"name": "light accent text on surface", "fg": "#822b6b", "bg": "#fbfcfa", "kind": "text"},
+  {"name": "light text on accent button", "fg": "#ffffff", "bg": "#822b6b", "kind": "text"},
+  {"name": "light NUTMEG line on surface", "fg": "#822b6b", "bg": "#fbfcfa", "kind": "ui"},
+  {"name": "light control line on surface", "fg": "#4b5753", "bg": "#fbfcfa", "kind": "ui"},
+  {"name": "light control border on surface", "fg": "#737d79", "bg": "#fbfcfa", "kind": "ui"},
+  {"name": "light control border on page", "fg": "#737d79", "bg": "#f3f5f2", "kind": "ui"},
+  {"name": "light hatched strip on surface", "fg": "#59635f", "bg": "#fbfcfa", "kind": "ui"},
+  {"name": "dark text on page", "fg": "#e4e9e6", "bg": "#151918", "kind": "text"},
+  {"name": "dark text on surface", "fg": "#e4e9e6", "bg": "#1c2120", "kind": "text"},
+  {"name": "dark secondary text on page", "fg": "#b8c1bd", "bg": "#151918", "kind": "text"},
+  {"name": "dark secondary text on surface", "fg": "#b8c1bd", "bg": "#1c2120", "kind": "text"},
+  {"name": "dark muted text on page", "fg": "#9aa5a0", "bg": "#151918", "kind": "text"},
+  {"name": "dark muted text on surface", "fg": "#9aa5a0", "bg": "#1c2120", "kind": "text"},
+  {"name": "dark accent text on page", "fg": "#e08fca", "bg": "#151918", "kind": "text"},
+  {"name": "dark accent text on surface", "fg": "#e08fca", "bg": "#1c2120", "kind": "text"},
+  {"name": "dark text on accent button", "fg": "#151918", "bg": "#e08fca", "kind": "text"},
+  {"name": "dark NUTMEG line on surface", "fg": "#e08fca", "bg": "#1c2120", "kind": "ui"},
+  {"name": "dark control line on surface", "fg": "#a7b3ae", "bg": "#1c2120", "kind": "ui"},
+  {"name": "dark control border on surface", "fg": "#7f8a85", "bg": "#1c2120", "kind": "ui"},
+  {"name": "dark control border on page", "fg": "#7f8a85", "bg": "#151918", "kind": "ui"},
+  {"name": "dark hatched strip on surface", "fg": "#9aa5a0", "bg": "#1c2120", "kind": "ui"}
+ ]
+}

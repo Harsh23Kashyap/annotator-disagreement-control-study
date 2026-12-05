@@ -1,0 +1,71 @@
+{
+  "paper": {
+    "title": "NUTMEG: Separating Signal From Noise in Annotator Disagreement",
+    "version": "arXiv 2507.18890v1",
+    "url": "https://arxiv.org/abs/2507.18890v1",
+    "pdf_sha256": "e872765da9021c80cc54ba5cc331344988ca893fec7e72382726883dc228cfae"
+  },
+  "depth": "express",
+  "reading_method": "Body text read in full from the arXiv LaTeX source (acl_latex.tex); pages mapped to sections with pdftotext on the PDF",
+  "sections_read": [
+    "Abstract",
+    "1 Introduction",
+    "2 Modeling Annotator Disagreements",
+    "3 Methods",
+    "4 Experiment 1: Synthetic Data (4.1 Experimental Setup, 4.2 Results)",
+    "5 Experiment 2: Subpopulation Size",
+    "6 Experiment 3: Downstream Modeling",
+    "7 Conclusion",
+    "8 Limitations",
+    "9 Ethical Considerations",
+    "A Modeling Details"
+  ],
+  "pages_total": 13,
+  "pages_read": 10,
+  "pages_read_list": [1, 2, 3, 4, 5, 6, 7, 8, 9, 13],
+  "pages_skimmed": 3,
+  "pages_skimmed_list": [10, 11, 12],
+  "pages_skimmed_content": "References only",
+  "figures_total": 7,
+  "figures_inspected": [
+    "Figure 2: plate diagram, read from its TikZ source",
+    "Figure 3: generative process, read from its LaTeX source",
+    "Figure 4: Experiment 1 accuracy by method, spam rate and divisiveness, rendered as an image from figures/spam_divisiveness_experiment.pdf",
+    "Figure 5: estimated against true disagreement rate, rendered as an image from figures/disagreement_estimate_experiment.pdf"
+  ],
+  "figures_caption_only": ["Figure 1", "Figure 6", "Figure 7"],
+  "tables_total": 0,
+  "code": {
+    "repo": "https://github.com/jonathanivey/NUTMEG",
+    "commit": "42613c037ade637c822f91d9ffea4b60bac9af6d",
+    "license": "MIT",
+    "files_read": [
+      {"path": "README.md", "lines": 105},
+      {"path": "LICENSE", "lines": 5},
+      {"path": "experiments/generate_exp1_data.py", "lines": 74},
+      {"path": "experiments/run_exp1_comparison.py", "lines": 74},
+      {"path": "results/figure_data/exp1_comparison.csv", "lines": 397}
+    ],
+    "files_not_yet_read_on_the_reproduced_path": [
+      {"path": "synthetic_data_generator.py", "lines": 172},
+      {"path": "NUTMEG/nutmeg.py", "lines": 559},
+      {"path": "NUTMEG/mace.py", "lines": 460},
+      {"path": "NUTMEG/base.py", "lines": 50}
+    ]
+  },
+  "excluded": [
+    {"path": "experiments/run_downstream_model_comparison.py, models/, data/splits/", "reason": "Experiment 3 fine-tunes 149M-parameter ModernBERT models on a GPU (Appendix A); outside the CPU budget"},
+    {"path": "BCC and LFC baselines of Experiment 1", "reason": "Their outputs were read from precomputed files (named zheng_out_*) on a server path; the code that produced them is not in the repository"},
+    {"path": "experiments/run_subpopulation_size.py, run_disagreement_estimate.py, run_competence_correlation.py, run_mace_nutmeg_comparison.py", "reason": "Not on the reproduced path (Figure 4); not read at express depth"},
+    {"path": "References (pages 10 to 12)", "reason": "Skimmed only; no claim is drawn from them"}
+  ],
+  "open_questions": [
+    "The text says each annotator labels 'more than 20 items (average of 16.67 items per annotator)', but generate_exp1_data.py sets max_items_per_annotator = 20 and 500 items x 5 labels / 150 annotators = 16.67, so 'more than' probably means 'no more than'. Check in synthetic_data_generator.py.",
+    "run_exp1_comparison.py fits one generated dataset per grid cell and passes no random_state to NUTMEG or MACE, so the run-to-run spread of each cell is unknown. Check the defaults in NUTMEG/nutmeg.py.",
+    "NUTMEG/mace.py has docstring examples that import crowdkit, which suggests it was adapted from Toloka's Crowd-Kit. Crowd-Kit's license and any notice requirement were not checked.",
+    "cy-nutmeg 0.1.4 on PyPI declares no license and lists the requirement 'attr>=0.3.1', which names a different PyPI project from attrs (the plain Python code imports the attr module that attrs provides). Check before installing anything.",
+    "The run time estimate (about 85 s per plain Python NUTMEG fit on 500 items) is derived from README claims, not timed on this laptop.",
+    "Venue: the README cites EMNLP 2025; the ACL Anthology entry was not checked.",
+    "Appendix A of v1 says full model parameters are at 'http://anon', a placeholder left from anonymous review."
+  ]
+}

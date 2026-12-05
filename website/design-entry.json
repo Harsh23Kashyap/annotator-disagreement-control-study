@@ -1,0 +1,9 @@
+{
+ "slug": "study-109",
+ "institution": "University of Michigan",
+ "area": "natural language processing: annotation aggregation under disagreement",
+ "accent": "#822b6b",
+ "type_pairing": "Gill Sans headings and labels / Iowan Old Style text / Menlo figures",
+ "archetype": "coding sheet split: question and paper beside one saved case card, ruled sections below",
+ "signature": "coverage strip: each dataset's 500 items split into those a minority annotator labelled and those none did"
+}

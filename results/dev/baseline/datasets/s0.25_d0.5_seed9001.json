@@ -1,0 +1,76 @@
+{
+ "spam_rate": 0.25,
+ "div_rate": 0.5,
+ "seed": 9001,
+ "n_restarts": 10,
+ "n_iter": 1000,
+ "n_items": 500,
+ "n_annotations": 2500,
+ "n_workers": 150,
+ "n_minority_observed": 349,
+ "n_divisive": 261,
+ "scores": {
+  "majority_vote": {
+   "majority_accuracy": 0.92,
+   "minority_accuracy": 0.534,
+   "minority_accuracy_observed": 0.5845272206303725,
+   "minority_accuracy_unobserved": 0.41721854304635764,
+   "unobserved_minority_label_counts": {
+    "0": 79,
+    "1": 72
+   }
+  },
+  "mace": {
+   "majority_accuracy": 0.996,
+   "minority_accuracy": 0.482,
+   "minority_accuracy_observed": 0.498567335243553,
+   "minority_accuracy_unobserved": 0.44370860927152317,
+   "unobserved_minority_label_counts": {
+    "0": 79,
+    "1": 72
+   }
+  },
+  "nutmeg": {
+   "majority_accuracy": 0.992,
+   "minority_accuracy": 0.784,
+   "minority_accuracy_observed": 0.9083094555873925,
+   "minority_accuracy_unobserved": 0.4966887417218543,
+   "unobserved_minority_label_counts": {
+    "0": 151
+   }
+  },
+  "per_group_mace": {
+   "majority_accuracy": 0.996,
+   "minority_accuracy": 0.772,
+   "minority_accuracy_observed": 0.9140401146131805,
+   "minority_accuracy_unobserved": 0.44370860927152317,
+   "unobserved_minority_label_counts": {
+    "0": 79,
+    "1": 72
+   }
+  }
+ },
+ "paired_nutmeg_vs_per_group_mace": {
+  "n_items": 349,
+  "n_discordant": 2,
+  "a_right_only": 0,
+  "b_right_only": 2
+ },
+ "competence_corr": {
+  "nutmeg_vs_per_group_mace": 0.9227198538525709,
+  "nutmeg_vs_truth": 0.8399605155173481,
+  "mace_vs_truth": 0.5669643328563635,
+  "per_group_mace_vs_truth": 0.9038700223981238
+ },
+ "timings": {
+  "generate_s": 7.56,
+  "mace_s": 69.92,
+  "nutmeg_s": 115.66,
+  "per_group_mace_s": 149.83
+ },
+ "restart_check": {
+  "other_n_restarts": 1,
+  "identical_nutmeg_labels": true,
+  "seconds": 14.76
+ }
+}

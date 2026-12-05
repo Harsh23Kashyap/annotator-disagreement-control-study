@@ -1,0 +1,88 @@
+{
+ "n_datasets": 6,
+ "primary": {
+  "endpoint": "NUTMEG minus per-subpopulation MACE, minority accuracy on items with a minority annotator",
+  "per_dataset": [
+   -0.005730659025787954,
+   -0.002865329512893977,
+   0.002865329512894088,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "interval": {
+   "n": 6,
+   "mean": -0.0009551098376313072,
+   "sd": 0.002959299595956024,
+   "lo": -0.004060704302757345,
+   "hi": 0.0021504846274947305,
+   "half_width": 0.0031055944651260377
+  },
+  "n_discordant_items": 10,
+  "decision": "tie: interval inside the equivalence margin",
+  "margin": 0.02,
+  "precision_floor": 0.01,
+  "n_needed_for_floor_at_this_sd": 3
+ },
+ "mechanism_check": {
+  "median_competence_r": 0.9650734982311577,
+  "min_competence_r": 0.9183269942944168,
+  "holds": true
+ },
+ "paper_ordering": {
+  "n_datasets_checked": 2,
+  "n_hold": 2,
+  "rule": "NUTMEG minority accuracy above MACE and majority vote at divisiveness >= 0.6"
+ },
+ "secondary": {
+  "unobserved_minority_accuracy": {
+   "nutmeg": 0.49693194148239606,
+   "per_group_mace": 0.4838802209999875,
+   "mace": 0.4838802209999875,
+   "majority_vote": 0.47505019892493233
+  },
+  "nutmeg_unobserved_modal_label_share": {
+   "mean": 1.0,
+   "min": 1.0
+  },
+  "by_divisiveness": {
+   "0.0": {
+    "nutmeg_minority_all": 0.8029999999999999,
+    "per_group_mace_minority_all": 0.97,
+    "nutmeg_minority_unobserved": 0.49410708272533393,
+    "per_group_mace_minority_unobserved": 1.0,
+    "n": 2
+   },
+   "0.5": {
+    "nutmeg_minority_all": 0.802,
+    "per_group_mace_minority_all": 0.788,
+    "nutmeg_minority_unobserved": 0.49410708272533393,
+    "per_group_mace_minority_unobserved": 0.4450181464436712,
+    "n": 2
+   },
+   "1.0": {
+    "nutmeg_minority_all": 0.808,
+    "per_group_mace_minority_all": 0.644,
+    "nutmeg_minority_unobserved": 0.5025816589965204,
+    "per_group_mace_minority_unobserved": 0.006622516556291391,
+    "n": 2
+   }
+  },
+  "majority_accuracy_difference": {
+   "n": 6,
+   "mean": -0.001666666666666668,
+   "sd": 0.001966384160500352,
+   "lo": -0.0037302602864226824,
+   "hi": 0.0003969269530893465,
+   "half_width": 0.0020635936197560146
+  },
+  "competence_vs_truth_difference": {
+   "n": 3,
+   "mean": -0.0316230018193141,
+   "sd": 0.028788115613338758,
+   "lo": -0.10313664546375116,
+   "hi": 0.03989064182512296,
+   "half_width": 0.07151364364443706
+  }
+ }
+}

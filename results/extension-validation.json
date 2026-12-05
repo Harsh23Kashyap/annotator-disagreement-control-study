@@ -1,0 +1,371 @@
+{
+ "validator": "validate/validate_extension.py",
+ "command": "from the package root: environment/.venv/bin/python validate/validate_extension.py",
+ "inputs": {
+  "results/extension/datasets/s0.1_d0.2_seed1.json": "2f7836df25f474410f5d1106d8be0c72ba8fafa676160aa0db5358dedc698511",
+  "results/extension/datasets/s0.1_d0.4_seed1.json": "22a32ddeba446e0b23efda6d2c05e891e34bdb726fc0f393a349f72b9076a48a",
+  "results/extension/datasets/s0.1_d0.6_seed1.json": "f25a1e9f6c4ccf87f6f35e5a8a48eed4ecb8faf39263b97c742fe9f30329e335",
+  "results/extension/datasets/s0.1_d0.8_seed1.json": "de244ba9d26d7707341431567d6e7ba2d656b3a2bd1733bf7ed744846a98e9b1",
+  "results/extension/datasets/s0.1_d0_seed1.json": "4bdb75f541d36d50032274c2a5613236a6161a8b412bdb83e834b1bab3a26b52",
+  "results/extension/datasets/s0.1_d1_seed1.json": "1b5aa1ee6f6b959cf3846e3acb015491c522d8a406bfcb5c1d16ffeed06a6171",
+  "results/extension/datasets/s0.25_d0.2_seed1.json": "16e673a688b18860f8c46c6d63893b9201928cec699403a7c9dc3e0fa8ecb322",
+  "results/extension/datasets/s0.25_d0.4_seed1.json": "8e62804a0af3e84fdea1b61d57e972c0fe142ffc5d991440413118e8fef5ea32",
+  "results/extension/datasets/s0.25_d0.6_seed1.json": "0d88ec9a26bad212713e9b98fea404a4b9b35100c04ba8d8f8a29a12a3d3ea42",
+  "results/extension/datasets/s0.25_d0.8_seed1.json": "f38a036b2bf0ca935b324849d1fe1e5cfc106dc1c4fc4a14ef5a245fd5c30662",
+  "results/extension/datasets/s0.25_d0_seed1.json": "d73dedd677941982559609cd7d94b545513ee3adfa5ec732a2e987cf7fd7b0b2",
+  "results/extension/datasets/s0.25_d1_seed1.json": "7e32de314baa5761ded952382afca85f0bf1b2c1e9fa8af03873db7eb2773ebd",
+  "results/extension/datasets/s0_d0.2_seed1.json": "a6cb07298ad3f0a397cf2548ef836c599137a8276229d4e847e7a1427457b9e8",
+  "results/extension/datasets/s0_d0.4_seed1.json": "b41199512fc3c12abb8cb30fd8d521d0d2b2299e03316794df592f6c4640e965",
+  "results/extension/datasets/s0_d0.6_seed1.json": "90c43bbe6a47f2d840f8e753c394174e544093a44a1c961627a67bc6cf1d6001",
+  "results/extension/datasets/s0_d0.8_seed1.json": "caaf2b01414b73c6ef8117f2526d2ae4ac318dd243b8a1a83b2f9415b3ea37e6",
+  "results/extension/datasets/s0_d0_seed1.json": "b58215d12f4cfb85a72f7ce15063ff0de998c4d4028ff314d465bf7935b39b09",
+  "results/extension/datasets/s0_d1_seed1.json": "2ddc5bc512bcf5f964180e836a0cd6276d1745b68938f8c4d1b387f72ef81b19",
+  "results/extension/receipts/s0.1_d0.2_seed1.json.gz": "eb3b2b7812a9ff22a41fda425a592cbafc98b818f679fc0d2040918ef30d167f",
+  "results/extension/receipts/s0.1_d0.4_seed1.json.gz": "c069153bfacf40d9809e1894d764f2e47775b25db317f775185fe7e95be68e40",
+  "results/extension/receipts/s0.1_d0.6_seed1.json.gz": "37579b8e20a35b83adf82b798ab657b78f3e7f54393b1e80a1d19ee17ac0d09b",
+  "results/extension/receipts/s0.1_d0.8_seed1.json.gz": "d1e959926980723456c449baceb6c8aea9884edecff548e95d48a08aadc3354f",
+  "results/extension/receipts/s0.1_d0_seed1.json.gz": "d55d259e47829e9e35cf96ab63bd8c80716404ea77554c3bb78c37b75ffdb8b5",
+  "results/extension/receipts/s0.1_d1_seed1.json.gz": "27b568054ceed0391a97aeaa952409673c5da88756d8c865dd35645b1c32c58f",
+  "results/extension/receipts/s0.25_d0.2_seed1.json.gz": "73a57f0946e0e364a3fe554babcce4817c6e5b41c207924cf260a84d439771b8",
+  "results/extension/receipts/s0.25_d0.4_seed1.json.gz": "823768747c92593b69389a049c722555c01388efab12387b8da1d1950d3bb486",
+  "results/extension/receipts/s0.25_d0.6_seed1.json.gz": "c96fcfaf05a89567a40ed38d88ca6adc0d070e4fc9e84b72a3cf23b9a6066a6d",
+  "results/extension/receipts/s0.25_d0.8_seed1.json.gz": "b10e526b3c8b3f39376166fafe212425afdff3dd7035a12fa9ceb778f3b60b81",
+  "results/extension/receipts/s0.25_d0_seed1.json.gz": "43fa1026d82ff9f856f28acba31a1628b3160c49edc88baccd2259bef24772f6",
+  "results/extension/receipts/s0.25_d1_seed1.json.gz": "3dc9bd5915241424ed61bf392b90f4fbc872afbe06a0b754e066fa34e07b6d8f",
+  "results/extension/receipts/s0_d0.2_seed1.json.gz": "bc95e2d2ff8ead666ef33f90c8065bedb553099bd85e9692e050672d077d8e31",
+  "results/extension/receipts/s0_d0.4_seed1.json.gz": "442ec634ffee01963cf7b067bb04c220e14105d9bb5cb49a86426cc23436c5a5",
+  "results/extension/receipts/s0_d0.6_seed1.json.gz": "b52f80ab8539ff4d8f6364b69c2676aee6b53cd9f1dd7cead2213a4f20a33200",
+  "results/extension/receipts/s0_d0.8_seed1.json.gz": "c3b9933112d91f8e0062670fb44e69038cf71336df27c8d15aed3e2dfd4cd378",
+  "results/extension/receipts/s0_d0_seed1.json.gz": "ce763bad9e2d5396137bc3d82c51c9b5b1794fb97dc5c2474c89a8b00a5b0d1d",
+  "results/extension/receipts/s0_d1_seed1.json.gz": "c1257dfb2adc3f3c55b7f3e9143d5206f42ddd24be74efcda2e5010445f50a3a",
+  "results/extension/progress.jsonl": "8a53c7440f67bd73e8e405047b152db8c49198eb9b0a27cfd6ec1913131e074c",
+  "results/extension/run.json": "043c07f4df3ff3e3ff6aa0cc8f89a504b085be19599873db361261f6a45315d3",
+  "results/extension/analysis.json": "e4da95f490eb1ec46c7eeb24579e1e94e61bc314c8d2f0e596ab620370c7b699",
+  "results/freeze.json": "0c3aa5078819310b982944547861edf390265693dabe8c9600b560f0f946e44c",
+  "PROTOCOL.md": "7a98bfbfe2b5003ee16fb2c539c6392e86bb4cca92b41ac01997cec59cc9818c"
+ },
+ "passed": true,
+ "checks": [
+  {
+   "name": "seal: sealed files match results/freeze.json",
+   "ok": true,
+   "detail": "7 of 7 match"
+  },
+  {
+   "name": "cohort: dataset records are exactly the 18 registered cells",
+   "ok": true,
+   "detail": "18 records, missing [], extra []"
+  },
+  {
+   "name": "split: no development seed in the cohort",
+   "ok": true,
+   "detail": "development records []"
+  },
+  {
+   "name": "cohort: receipts are exactly the 18 registered cells",
+   "ok": true,
+   "detail": "18 receipts"
+  },
+  {
+   "name": "run.json: outputs list the 18 cells, none failed",
+   "ok": true,
+   "detail": "18 outputs, failed []"
+  },
+  {
+   "name": "progress: one start and one clean end per cell",
+   "ok": true,
+   "detail": "18 starts, 18 ends"
+  },
+  {
+   "name": "identity: record content matches its cell and the registered settings",
+   "ok": true,
+   "detail": "18 of 18"
+  },
+  {
+   "name": "receipts: command, exit, stdout and input hashes agree with record and seal",
+   "ok": true,
+   "detail": "18 of 18 clean"
+  },
+  {
+   "name": "counts: every accuracy is a whole count over its denominator; observed plus unobserved equals all items",
+   "ok": true,
+   "detail": "72 of 72 method records"
+  },
+  {
+   "name": "paired: discordant split reproduces the NUTMEG minus per-subpopulation correct count",
+   "ok": true,
+   "detail": "18 of 18"
+  },
+  {
+   "name": "divisive counts: 0 at divisiveness 0, 500 at 1, within 4 binomial sd otherwise",
+   "ok": true,
+   "detail": "18 of 18"
+  },
+  {
+   "name": "primary: per-dataset differences match analysis.json in sorted-name order",
+   "ok": true,
+   "detail": "18 of 18 equal"
+  },
+  {
+   "name": "primary: mean, sd and 95% t-interval match analysis.json",
+   "ok": true,
+   "detail": "recomputed mean -0.002909, interval -0.004892 to -0.000926"
+  },
+  {
+   "name": "primary: discordant item count matches",
+   "ok": true,
+   "detail": "22 recomputed, 22 reported"
+  },
+  {
+   "name": "primary: decision follows the registered rule",
+   "ok": true,
+   "detail": "recomputed tie, reported 'tie: interval inside the equivalence margin'"
+  },
+  {
+   "name": "primary: precision floor met (half-width at most 0.01)",
+   "ok": true,
+   "detail": "half-width 0.001983"
+  },
+  {
+   "name": "primary: datasets needed for the floor at this sd",
+   "ok": true,
+   "detail": "3 recomputed, 3 reported"
+  },
+  {
+   "name": "mechanism: median and minimum competence correlation match; holds at 0.9",
+   "ok": true,
+   "detail": "median 0.9469, min 0.8766"
+  },
+  {
+   "name": "ordering: count of datasets at divisiveness 0.6 or more where the paper's ordering holds",
+   "ok": true,
+   "detail": "9 of 9 recomputed, 9 of 9 reported"
+  },
+  {
+   "name": "secondary: unobserved-item minority accuracy per method",
+   "ok": true,
+   "detail": "{\"majority_vote\": 0.502137, \"mace\": 0.498932, \"nutmeg\": 0.5, \"per_group_mace\": 0.498932}"
+  },
+  {
+   "name": "secondary: NUTMEG modal-label share on unobserved items",
+   "ok": true,
+   "detail": "mean 1.0000, min 1.0000"
+  },
+  {
+   "name": "secondary: by-divisiveness means",
+   "ok": true,
+   "detail": "6 levels"
+  },
+  {
+   "name": "secondary: majority accuracy difference interval",
+   "ok": true,
+   "detail": "mean -0.000333"
+  },
+  {
+   "name": "secondary: competence-vs-truth difference on the 12 datasets with spam above 0",
+   "ok": true,
+   "detail": "n 12, mean -0.082098"
+  },
+  {
+   "name": "secondary: restart identity on the first dataset (10 restarts give the same NUTMEG labels)",
+   "ok": true,
+   "detail": "{\"other_n_restarts\": 10, \"identical_nutmeg_labels\": true, \"seconds\": 104.55}"
+  }
+ ],
+ "corruption_tests": [
+  {
+   "name": "reorder: swap two entries of the reported per-dataset primary list",
+   "rejected": true,
+   "failed_checks": [
+    "primary: per-dataset differences match analysis.json in sorted-name order"
+   ]
+  },
+  {
+   "name": "reorder: swap the contents of two dataset records",
+   "rejected": true,
+   "failed_checks": [
+    "identity: record content matches its cell and the registered settings",
+    "receipts: command, exit, stdout and input hashes agree with record and seal"
+   ]
+  },
+  {
+   "name": "score change: NUTMEG observed minority accuracy up by one item in one dataset",
+   "rejected": true,
+   "failed_checks": [
+    "counts: every accuracy is a whole count over its denominator; observed plus unobserved equals all items",
+    "paired: discordant split reproduces the NUTMEG minus per-subpopulation correct count"
+   ]
+  },
+  {
+   "name": "score change: reported cohort mean moved by 0.001",
+   "rejected": true,
+   "failed_checks": [
+    "primary: mean, sd and 95% t-interval match analysis.json"
+   ]
+  },
+  {
+   "name": "membership change: drop one dataset",
+   "rejected": true,
+   "failed_checks": [
+    "cohort: dataset records are exactly the 18 registered cells",
+    "primary: per-dataset differences match analysis.json in sorted-name order",
+    "primary: mean, sd and 95% t-interval match analysis.json",
+    "primary: datasets needed for the floor at this sd",
+    "mechanism: median and minimum competence correlation match; holds at 0.9",
+    "ordering: count of datasets at divisiveness 0.6 or more where the paper's ordering holds",
+    "secondary: unobserved-item minority accuracy per method",
+    "secondary: by-divisiveness means",
+    "secondary: majority accuracy difference interval"
+   ]
+  },
+  {
+   "name": "membership change: add a development-seed dataset",
+   "rejected": true,
+   "failed_checks": [
+    "cohort: dataset records are exactly the 18 registered cells",
+    "split: no development seed in the cohort",
+    "receipts: command, exit, stdout and input hashes agree with record and seal",
+    "primary: per-dataset differences match analysis.json in sorted-name order",
+    "primary: mean, sd and 95% t-interval match analysis.json",
+    "primary: discordant item count matches",
+    "mechanism: median and minimum competence correlation match; holds at 0.9",
+    "secondary: unobserved-item minority accuracy per method",
+    "secondary: by-divisiveness means",
+    "secondary: majority accuracy difference interval",
+    "secondary: competence-vs-truth difference on the 12 datasets with spam above 0"
+   ]
+  },
+  {
+   "name": "label flip: swap the NUTMEG and per-subpopulation MACE labels in one dataset",
+   "rejected": true,
+   "failed_checks": [
+    "paired: discordant split reproduces the NUTMEG minus per-subpopulation correct count",
+    "primary: per-dataset differences match analysis.json in sorted-name order",
+    "primary: mean, sd and 95% t-interval match analysis.json",
+    "primary: datasets needed for the floor at this sd",
+    "secondary: unobserved-item minority accuracy per method",
+    "secondary: NUTMEG modal-label share on unobserved items",
+    "secondary: by-divisiveness means",
+    "secondary: majority accuracy difference interval"
+   ]
+  },
+  {
+   "name": "label flip: reported decision changed to NUTMEG better",
+   "rejected": true,
+   "failed_checks": [
+    "primary: decision follows the registered rule"
+   ]
+  },
+  {
+   "name": "label flip: one NUTMEG unobserved prediction moved to the other label",
+   "rejected": true,
+   "failed_checks": [
+    "secondary: NUTMEG modal-label share on unobserved items"
+   ]
+  },
+  {
+   "name": "hash change: one receipt's src/exp1.py hash altered",
+   "rejected": true,
+   "failed_checks": [
+    "receipts: command, exit, stdout and input hashes agree with record and seal"
+   ]
+  }
+ ],
+ "recomputed": {
+  "primary_endpoint": -0.0029088656179639405,
+  "primary_interval": {
+   "n": 18,
+   "mean": -0.0029088656179639405,
+   "sd": 0.003988342978121208,
+   "lo": -0.0048922219202142715,
+   "hi": -0.0009255093157136099,
+   "half_width": 0.0019833563022503306
+  },
+  "per_dataset_order": [
+   "s0.1_d0.2_seed1",
+   "s0.1_d0.4_seed1",
+   "s0.1_d0.6_seed1",
+   "s0.1_d0.8_seed1",
+   "s0.1_d0_seed1",
+   "s0.1_d1_seed1",
+   "s0.25_d0.2_seed1",
+   "s0.25_d0.4_seed1",
+   "s0.25_d0.6_seed1",
+   "s0.25_d0.8_seed1",
+   "s0.25_d0_seed1",
+   "s0.25_d1_seed1",
+   "s0_d0.2_seed1",
+   "s0_d0.4_seed1",
+   "s0_d0.6_seed1",
+   "s0_d0.8_seed1",
+   "s0_d0_seed1",
+   "s0_d1_seed1"
+  ],
+  "per_dataset": [
+   -0.0029239766081871066,
+   -0.0029239766081871066,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   -0.005813953488372103,
+   -0.008720930232558155,
+   -0.011627906976744096,
+   -0.008720930232558155,
+   -0.0029069767441860517,
+   -0.008720930232558155,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "decision": "tie",
+  "n_discordant_items": 22,
+  "nutmeg_right_only": 2,
+  "per_group_mace_right_only": 20,
+  "datasets_per_group_ahead": 8,
+  "datasets_equal": 10,
+  "datasets_nutmeg_ahead": 0,
+  "items_with_minority_annotator_min_max": [
+   342,
+   345
+  ],
+  "n_needed_for_floor_at_this_sd": 3,
+  "mechanism_median": 0.9469380905875627,
+  "mechanism_min": 0.8765788491020939,
+  "ordering_hold": "9 of 9",
+  "unobserved_minority_accuracy": {
+   "majority_vote": 0.5021367521367521,
+   "mace": 0.4989316239316239,
+   "nutmeg": 0.5,
+   "per_group_mace": 0.4989316239316239
+  },
+  "nutmeg_modal_share_mean_min": [
+   1.0,
+   1.0
+  ],
+  "majority_accuracy_difference": {
+   "n": 18,
+   "mean": -0.00033333333333333365,
+   "sd": 0.0021962534944228807,
+   "lo": -0.0014255045015097712,
+   "hi": 0.0007588378348431038,
+   "half_width": 0.0010921711681764375
+  },
+  "competence_vs_truth_difference": {
+   "n": 12,
+   "mean": -0.0820978912176308,
+   "sd": 0.03430963548638243,
+   "lo": -0.10389719358895574,
+   "hi": -0.06029858884630584,
+   "half_width": 0.021799302371324956
+  },
+  "restart_identity": {
+   "other_n_restarts": 10,
+   "identical_nutmeg_labels": true,
+   "seconds": 104.55
+  }
+ }
+}

@@ -1,0 +1,12 @@
+{"event": "start", "dataset": "s0_d0_seed9001", "t": 1796153416.8873541}
+{"event": "start", "dataset": "s0_d0.5_seed9001", "t": 1796153416.88752}
+{"event": "start", "dataset": "s0.25_d0.5_seed9001", "t": 1796153416.888129}
+{"event": "start", "dataset": "s0.25_d0_seed9001", "t": 1796153416.887893}
+{"event": "start", "dataset": "s0.25_d1_seed9001", "t": 1796153416.888306}
+{"event": "start", "dataset": "s0_d1_seed9001", "t": 1796153416.887711}
+{"event": "end", "dataset": "s0.25_d0_seed9001", "returncode": 0, "seconds": 358.404, "timed_out": false}
+{"event": "end", "dataset": "s0_d1_seed9001", "returncode": 0, "seconds": 358.561, "timed_out": false}
+{"event": "end", "dataset": "s0_d0_seed9001", "returncode": 0, "seconds": 358.921, "timed_out": false}
+{"event": "end", "dataset": "s0.25_d1_seed9001", "returncode": 0, "seconds": 359.151, "timed_out": false}
+{"event": "end", "dataset": "s0.25_d0.5_seed9001", "returncode": 0, "seconds": 359.292, "timed_out": false}
+{"event": "end", "dataset": "s0_d0.5_seed9001", "returncode": 0, "seconds": 360.006, "timed_out": false}

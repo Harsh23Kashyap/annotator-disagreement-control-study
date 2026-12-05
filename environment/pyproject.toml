@@ -1,0 +1,17 @@
+[project]
+name = "nutmeg-exp1-check"
+version = "0.1.0"
+description = "Local environment for the NUTMEG Experiment 1 baseline check and the sealed per-group comparison"
+requires-python = "==3.13.*"
+dependencies = [
+    "numpy==2.3.5",
+    "pandas==2.3.3",
+    "scipy==1.16.3",
+    "scikit-learn==1.7.2",
+    "attrs==26.1.0",
+    "tqdm==4.67.1",
+    "pytest==9.2.0",
+]
+
+[tool.uv]
+package = false

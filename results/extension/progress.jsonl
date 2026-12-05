@@ -1,0 +1,36 @@
+{"event": "start", "dataset": "s0_d0_seed1", "t": 1796154387.027186}
+{"event": "start", "dataset": "s0_d0.2_seed1", "t": 1796154387.027369}
+{"event": "start", "dataset": "s0_d0.6_seed1", "t": 1796154387.029569}
+{"event": "start", "dataset": "s0.1_d0.2_seed1", "t": 1796154387.0314019}
+{"event": "start", "dataset": "s0_d0.8_seed1", "t": 1796154387.030498}
+{"event": "start", "dataset": "s0_d1_seed1", "t": 1796154387.030967}
+{"event": "start", "dataset": "s0.1_d0_seed1", "t": 1796154387.0311732}
+{"event": "start", "dataset": "s0_d0.4_seed1", "t": 1796154387.027612}
+{"event": "end", "dataset": "s0_d0.8_seed1", "returncode": 0, "seconds": 38.307, "timed_out": false}
+{"event": "start", "dataset": "s0.1_d0.4_seed1", "t": 1796154425.350376}
+{"event": "end", "dataset": "s0_d1_seed1", "returncode": 0, "seconds": 38.721, "timed_out": false}
+{"event": "start", "dataset": "s0.1_d0.6_seed1", "t": 1796154425.768003}
+{"event": "end", "dataset": "s0_d0.4_seed1", "returncode": 0, "seconds": 38.723, "timed_out": false}
+{"event": "start", "dataset": "s0.1_d0.8_seed1", "t": 1796154425.773522}
+{"event": "end", "dataset": "s0.1_d0.2_seed1", "returncode": 0, "seconds": 38.864, "timed_out": false}
+{"event": "start", "dataset": "s0.1_d1_seed1", "t": 1796154425.9079292}
+{"event": "end", "dataset": "s0_d0.2_seed1", "returncode": 0, "seconds": 39.044, "timed_out": false}
+{"event": "start", "dataset": "s0.25_d0_seed1", "t": 1796154426.0853078}
+{"event": "end", "dataset": "s0.1_d0_seed1", "returncode": 0, "seconds": 39.412, "timed_out": false}
+{"event": "start", "dataset": "s0.25_d0.2_seed1", "t": 1796154426.459949}
+{"event": "end", "dataset": "s0_d0.6_seed1", "returncode": 0, "seconds": 39.476, "timed_out": false}
+{"event": "start", "dataset": "s0.25_d0.4_seed1", "t": 1796154426.518527}
+{"event": "end", "dataset": "s0.1_d0.4_seed1", "returncode": 0, "seconds": 44.625, "timed_out": false}
+{"event": "start", "dataset": "s0.25_d0.6_seed1", "t": 1796154469.98508}
+{"event": "end", "dataset": "s0.25_d0_seed1", "returncode": 0, "seconds": 44.572, "timed_out": false}
+{"event": "start", "dataset": "s0.25_d0.8_seed1", "t": 1796154470.668771}
+{"event": "end", "dataset": "s0.1_d0.8_seed1", "returncode": 0, "seconds": 45.288, "timed_out": false}
+{"event": "start", "dataset": "s0.25_d1_seed1", "t": 1796154471.071763}
+{"event": "end", "dataset": "s0.1_d1_seed1", "returncode": 0, "seconds": 45.57, "timed_out": false}
+{"event": "end", "dataset": "s0.25_d0.2_seed1", "returncode": 0, "seconds": 45.396, "timed_out": false}
+{"event": "end", "dataset": "s0.1_d0.6_seed1", "returncode": 0, "seconds": 46.125, "timed_out": false}
+{"event": "end", "dataset": "s0.25_d0.4_seed1", "returncode": 0, "seconds": 45.377, "timed_out": false}
+{"event": "end", "dataset": "s0.25_d0.6_seed1", "returncode": 0, "seconds": 34.213, "timed_out": false}
+{"event": "end", "dataset": "s0.25_d0.8_seed1", "returncode": 0, "seconds": 34.089, "timed_out": false}
+{"event": "end", "dataset": "s0.25_d1_seed1", "returncode": 0, "seconds": 33.955, "timed_out": false}
+{"event": "end", "dataset": "s0_d0_seed1", "returncode": 0, "seconds": 143.218, "timed_out": false}

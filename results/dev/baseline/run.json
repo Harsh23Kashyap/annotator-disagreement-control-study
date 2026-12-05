@@ -1,0 +1,16 @@
+{
+ "started": "2026-12-02T01:00:16+0530",
+ "finished": "2026-12-02T01:06:16+0530",
+ "n_jobs": 6,
+ "restarts": 10,
+ "iters": 1000,
+ "failed": [],
+ "outputs": [
+  "results/dev/baseline/datasets/s0_d0_seed9001.json",
+  "results/dev/baseline/datasets/s0_d0.5_seed9001.json",
+  "results/dev/baseline/datasets/s0_d1_seed9001.json",
+  "results/dev/baseline/datasets/s0.25_d0_seed9001.json",
+  "results/dev/baseline/datasets/s0.25_d0.5_seed9001.json",
+  "results/dev/baseline/datasets/s0.25_d1_seed9001.json"
+ ]
+}

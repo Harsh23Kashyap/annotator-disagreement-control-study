@@ -1,0 +1,819 @@
+{
+ "schema": 1,
+ "package_version": "1.0.0",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "On items with at least one minority annotator (342 to 345 of 500 items per dataset), NUTMEG's minority accuracy minus that of MACE fitted separately on each subpopulation averaged -0.0029 over 18 datasets, with a 95% t-interval of -0.0049 to -0.0009.",
+   "label": "actual local execution",
+   "display_values": [
+    "342",
+    "345",
+    "500",
+    "-0.0029",
+    "0.0029",
+    "18",
+    "95",
+    "-0.0049",
+    "0.0049",
+    "-0.0009",
+    "0.0009"
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "The half-width is 0.0020, under the registered precision floor of 0.01, and the interval lies inside the registered equivalence margin of 0.02, so the registered decision is a tie.",
+   "label": "actual local execution",
+   "display_values": [
+    "0.0020",
+    "0.01",
+    "0.02"
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "The per-subpopulation fit was ahead on 8 of 18 datasets (6 of 6 at spam rate 0.25, 2 of 6 at spam rate 0.1), equal on 10 of 18 (6 of 6 at spam rate 0) and behind on 0 of 18.",
+   "label": "separately implemented local validation",
+   "display_values": [
+    "8",
+    "18",
+    "6",
+    "0.25",
+    "2",
+    "0.1",
+    "10",
+    "0"
+   ]
+  },
+  {
+   "id": "C4",
+   "text": "Across the cohort, 22 items had exactly one of the two methods right, NUTMEG alone on 2 and the per-subpopulation fit alone on 20, under the registered floor of 30 such items for a directional claim.",
+   "label": "separately implemented local validation",
+   "display_values": [
+    "22",
+    "2",
+    "20",
+    "30"
+   ]
+  },
+  {
+   "id": "C5",
+   "text": "The per-dataset Pearson correlation between the two fits' annotator competence had a median of 0.947 over 18 datasets (registered threshold 0.9) and a minimum of 0.877, at spam rate 0.1 and divisiveness 0.2.",
+   "label": "actual local execution",
+   "display_values": [
+    "0.947",
+    "18",
+    "0.9",
+    "0.877",
+    "0.1",
+    "0.2"
+   ]
+  },
+  {
+   "id": "C6",
+   "text": "Majority accuracy over all items, NUTMEG minus the per-subpopulation fit: mean -0.0003, 95% interval -0.0014 to 0.0008, over 18 datasets.",
+   "label": "actual local execution",
+   "display_values": [
+    "-0.0003",
+    "0.0003",
+    "95",
+    "-0.0014",
+    "0.0014",
+    "0.0008",
+    "18"
+   ]
+  },
+  {
+   "id": "C7",
+   "text": "Correlation with the true competence, NUTMEG minus the per-subpopulation fit, on the 12 datasets where the true competence varies: mean -0.082, 95% interval -0.104 to -0.060.",
+   "label": "actual local execution",
+   "display_values": [
+    "12",
+    "-0.082",
+    "0.082",
+    "95",
+    "-0.104",
+    "0.104",
+    "-0.060",
+    "0.060",
+    "1"
+   ]
+  },
+  {
+   "id": "C8",
+   "text": "NUTMEG's minority accuracy over all items exceeded both MACE's and majority vote's on 9 of 9 datasets at divisiveness 0.6 or more, the ordering the paper reports.",
+   "label": "actual local execution",
+   "display_values": [
+    "9",
+    "0.6"
+   ]
+  },
+  {
+   "id": "C9",
+   "text": "On items no minority annotator labelled (155 to 158 of 500 per dataset), NUTMEG gave its most common label to every item in 18 of 18 datasets, with minority accuracy 0.500 against 0.499 for the per-subpopulation fit, 0.499 for MACE and 0.502 for majority vote.",
+   "label": "actual local execution",
+   "display_values": [
+    "155",
+    "158",
+    "500",
+    "18",
+    "0.500",
+    "0.499",
+    "0.502"
+   ]
+  },
+  {
+   "id": "C10",
+   "text": "In predict_unobserved_instances the presence test checks an integer index against the subpopulation names, which are strings in Experiment 1, so every such item gets the first label; Section 3 of the paper describes imputing these labels, so this is a difference between the released code and the described method in this setup.",
+   "label": "authored diagnostic",
+   "display_values": [
+    "3",
+    "1"
+   ]
+  },
+  {
+   "id": "C11",
+   "text": "Over all items the per-subpopulation fit's minority accuracy falls from 0.977 at divisiveness 0 to 0.665 at divisiveness 1.0 (mean of 3 datasets per level), while NUTMEG's stays between 0.814 and 0.827.",
+   "label": "actual local execution",
+   "display_values": [
+    "0.977",
+    "0",
+    "0.665",
+    "1.0",
+    "3",
+    "0.814",
+    "0.827"
+   ]
+  },
+  {
+   "id": "C12",
+   "text": "Over all items NUTMEG is ahead at divisiveness 0.6, 0.8 and 1.0 (0.821, 0.822 and 0.827 against 0.781, 0.723 and 0.665) and behind at 0, 0.2 and 0.4, so its advantage over all items at high divisiveness comes from the items without a minority annotator.",
+   "label": "actual local execution",
+   "display_values": [
+    "0.6",
+    "0.8",
+    "1.0",
+    "0.821",
+    "0.822",
+    "0.827",
+    "0.781",
+    "0.723",
+    "0.665",
+    "0",
+    "0.2",
+    "0.4"
+   ]
+  },
+  {
+   "id": "C13",
+   "text": "18 of 18 datasets exited 0 and none reached the 3600 s timeout; 18 of 18 receipts carry one numpy RuntimeWarning (invalid value in divide) from nutmeg.py line 546.",
+   "label": "actual local execution",
+   "display_values": [
+    "18",
+    "0",
+    "3600",
+    "546"
+   ]
+  },
+  {
+   "id": "C14",
+   "text": "On the first dataset, 10 restarts gave the same NUTMEG labels as 1 restart.",
+   "label": "actual local execution",
+   "display_values": [
+    "10",
+    "1"
+   ]
+  },
+  {
+   "id": "C15",
+   "text": "A validator that imports no producer code recomputed every reported value from the 18 dataset records and matched analysis.json to 1e-12; 25 of 25 checks passed and 10 of 10 planted corruptions were rejected.",
+   "label": "separately implemented local validation",
+   "display_values": [
+    "18",
+    "1e-12",
+    "25",
+    "10"
+   ]
+  },
+  {
+   "id": "C16",
+   "text": "A clean rerun on the same machine and locked environment found 0 differences over 740 dataset fields and 85 analysis fields.",
+   "label": "clean rerun",
+   "display_values": [
+    "0",
+    "740",
+    "85"
+   ]
+  },
+  {
+   "id": "C17",
+   "text": "Before the seal, 35 of 36 comparisons with the released figure data on 6 development datasets were within 0.06, and the largest gap was 0.068.",
+   "label": "actual local execution",
+   "display_values": [
+    "35",
+    "36",
+    "6",
+    "0.06",
+    "0.068"
+   ]
+  },
+  {
+   "id": "C18",
+   "text": "The design covers 18 of the paper's 66 grid cells, one synthetic dataset each, with 500 items, 2 labels and 2 groups of 120 and 30 annotators; real data such as POPQUORN was not tested.",
+   "label": "actual local execution",
+   "display_values": [
+    "18",
+    "66",
+    "500",
+    "2",
+    "120",
+    "30"
+   ]
+  },
+  {
+   "id": "C19",
+   "text": "For each of the 18 datasets, the case explorer shows counts from that dataset's record in the sealed run: of 500 items, 342 to 345 had a minority annotator and 155 to 158 had none; on the first group, how many items NUTMEG and the per-subpopulation fit gave the right minority label and how many only one of them got right; on the second group, how many items each method labelled 0 and 1 and how many it got right; and the per-dataset correlation between the two fits' annotator competence, 0.877 to 0.998.",
+   "label": "actual local execution",
+   "display_values": [
+    "0",
+    "0.1",
+    "0.2",
+    "0.25",
+    "0.4",
+    "0.6",
+    "0.8",
+    "0.877",
+    "0.882",
+    "0.898",
+    "0.905",
+    "0.910",
+    "0.914",
+    "0.915",
+    "0.925",
+    "0.946",
+    "0.947",
+    "0.952",
+    "0.954",
+    "0.998",
+    "1",
+    "1.0",
+    "2",
+    "3",
+    "4",
+    "18",
+    "26",
+    "29",
+    "32",
+    "55",
+    "56",
+    "63",
+    "65",
+    "67",
+    "69",
+    "70",
+    "71",
+    "72",
+    "73",
+    "75",
+    "76",
+    "79",
+    "82",
+    "83",
+    "84",
+    "85",
+    "86",
+    "87",
+    "88",
+    "90",
+    "95",
+    "99",
+    "100",
+    "123",
+    "129",
+    "155",
+    "156",
+    "158",
+    "311",
+    "312",
+    "313",
+    "314",
+    "315",
+    "337",
+    "338",
+    "342",
+    "344",
+    "345",
+    "500"
+   ]
+  },
+  {
+   "id": "C20",
+   "text": "Minority accuracy over all 500 items, mean of 3 datasets per divisiveness level (0, 0.2, 0.4, 0.6, 0.8 and 1.0): NUTMEG 0.814, 0.817, 0.817, 0.821, 0.822 and 0.827; the per-subpopulation fit 0.977, 0.919, 0.861, 0.781, 0.723 and 0.665.",
+   "label": "actual local execution",
+   "display_values": [
+    "500",
+    "3",
+    "0",
+    "0.2",
+    "0.4",
+    "0.6",
+    "0.8",
+    "1.0",
+    "0.814",
+    "0.817",
+    "0.817",
+    "0.821",
+    "0.822",
+    "0.827",
+    "0.977",
+    "0.919",
+    "0.861",
+    "0.781",
+    "0.723",
+    "0.665"
+   ]
+  }
+ ],
+ "cases": [
+  {
+   "id": "s0_d0",
+   "record": "results/extension/datasets/s0_d0_seed1.json",
+   "record_sha256": "b58215d12f4cfb85a72f7ce15063ff0de998c4d4028ff314d465bf7935b39b09",
+   "spam": "0",
+   "div": "0",
+   "n_items": "500",
+   "observed": "345",
+   "unobserved": "155",
+   "nutmeg_observed_right": "345",
+   "per_group_observed_right": "345",
+   "nutmeg_only_right": "0",
+   "per_group_only_right": "0",
+   "nutmeg_unobserved_labels": {
+    "0": "0",
+    "1": "155"
+   },
+   "per_group_unobserved_labels": {
+    "0": "84",
+    "1": "71"
+   },
+   "nutmeg_unobserved_right": "71",
+   "per_group_unobserved_right": "155",
+   "competence_r": "0.998"
+  },
+  {
+   "id": "s0_d0.2",
+   "record": "results/extension/datasets/s0_d0.2_seed1.json",
+   "record_sha256": "a6cb07298ad3f0a397cf2548ef836c599137a8276229d4e847e7a1427457b9e8",
+   "spam": "0",
+   "div": "0.2",
+   "n_items": "500",
+   "observed": "345",
+   "unobserved": "155",
+   "nutmeg_observed_right": "345",
+   "per_group_observed_right": "345",
+   "nutmeg_only_right": "0",
+   "per_group_only_right": "0",
+   "nutmeg_unobserved_labels": {
+    "0": "155",
+    "1": "0"
+   },
+   "per_group_unobserved_labels": {
+    "0": "88",
+    "1": "67"
+   },
+   "nutmeg_unobserved_right": "84",
+   "per_group_unobserved_right": "129",
+   "competence_r": "0.998"
+  },
+  {
+   "id": "s0_d0.4",
+   "record": "results/extension/datasets/s0_d0.4_seed1.json",
+   "record_sha256": "b41199512fc3c12abb8cb30fd8d521d0d2b2299e03316794df592f6c4640e965",
+   "spam": "0",
+   "div": "0.4",
+   "n_items": "500",
+   "observed": "345",
+   "unobserved": "155",
+   "nutmeg_observed_right": "345",
+   "per_group_observed_right": "345",
+   "nutmeg_only_right": "0",
+   "per_group_only_right": "0",
+   "nutmeg_unobserved_labels": {
+    "0": "155",
+    "1": "0"
+   },
+   "per_group_unobserved_labels": {
+    "0": "90",
+    "1": "65"
+   },
+   "nutmeg_unobserved_right": "84",
+   "per_group_unobserved_right": "99",
+   "competence_r": "0.998"
+  },
+  {
+   "id": "s0_d0.6",
+   "record": "results/extension/datasets/s0_d0.6_seed1.json",
+   "record_sha256": "90c43bbe6a47f2d840f8e753c394174e544093a44a1c961627a67bc6cf1d6001",
+   "spam": "0",
+   "div": "0.6",
+   "n_items": "500",
+   "observed": "345",
+   "unobserved": "155",
+   "nutmeg_observed_right": "345",
+   "per_group_observed_right": "345",
+   "nutmeg_only_right": "0",
+   "per_group_only_right": "0",
+   "nutmeg_unobserved_labels": {
+    "0": "0",
+    "1": "155"
+   },
+   "per_group_unobserved_labels": {
+    "0": "65",
+    "1": "90"
+   },
+   "nutmeg_unobserved_right": "71",
+   "per_group_unobserved_right": "56",
+   "competence_r": "0.998"
+  },
+  {
+   "id": "s0_d0.8",
+   "record": "results/extension/datasets/s0_d0.8_seed1.json",
+   "record_sha256": "caaf2b01414b73c6ef8117f2526d2ae4ac318dd243b8a1a83b2f9415b3ea37e6",
+   "spam": "0",
+   "div": "0.8",
+   "n_items": "500",
+   "observed": "345",
+   "unobserved": "155",
+   "nutmeg_observed_right": "345",
+   "per_group_observed_right": "345",
+   "nutmeg_only_right": "0",
+   "per_group_only_right": "0",
+   "nutmeg_unobserved_labels": {
+    "0": "0",
+    "1": "155"
+   },
+   "per_group_unobserved_labels": {
+    "0": "67",
+    "1": "88"
+   },
+   "nutmeg_unobserved_right": "71",
+   "per_group_unobserved_right": "26",
+   "competence_r": "0.998"
+  },
+  {
+   "id": "s0_d1",
+   "record": "results/extension/datasets/s0_d1_seed1.json",
+   "record_sha256": "2ddc5bc512bcf5f964180e836a0cd6276d1745b68938f8c4d1b387f72ef81b19",
+   "spam": "0",
+   "div": "1.0",
+   "n_items": "500",
+   "observed": "345",
+   "unobserved": "155",
+   "nutmeg_observed_right": "345",
+   "per_group_observed_right": "345",
+   "nutmeg_only_right": "0",
+   "per_group_only_right": "0",
+   "nutmeg_unobserved_labels": {
+    "0": "155",
+    "1": "0"
+   },
+   "per_group_unobserved_labels": {
+    "0": "71",
+    "1": "84"
+   },
+   "nutmeg_unobserved_right": "84",
+   "per_group_unobserved_right": "0",
+   "competence_r": "0.998"
+  },
+  {
+   "id": "s0.1_d0",
+   "record": "results/extension/datasets/s0.1_d0_seed1.json",
+   "record_sha256": "4bdb75f541d36d50032274c2a5613236a6161a8b412bdb83e834b1bab3a26b52",
+   "spam": "0.1",
+   "div": "0",
+   "n_items": "500",
+   "observed": "342",
+   "unobserved": "158",
+   "nutmeg_observed_right": "338",
+   "per_group_observed_right": "338",
+   "nutmeg_only_right": "0",
+   "per_group_only_right": "0",
+   "nutmeg_unobserved_labels": {
+    "0": "158",
+    "1": "0"
+   },
+   "per_group_unobserved_labels": {
+    "0": "82",
+    "1": "76"
+   },
+   "nutmeg_unobserved_right": "82",
+   "per_group_unobserved_right": "158",
+   "competence_r": "0.954"
+  },
+  {
+   "id": "s0.1_d0.2",
+   "record": "results/extension/datasets/s0.1_d0.2_seed1.json",
+   "record_sha256": "2f7836df25f474410f5d1106d8be0c72ba8fafa676160aa0db5358dedc698511",
+   "spam": "0.1",
+   "div": "0.2",
+   "n_items": "500",
+   "observed": "342",
+   "unobserved": "158",
+   "nutmeg_observed_right": "337",
+   "per_group_observed_right": "338",
+   "nutmeg_only_right": "0",
+   "per_group_only_right": "1",
+   "nutmeg_unobserved_labels": {
+    "0": "0",
+    "1": "158"
+   },
+   "per_group_unobserved_labels": {
+    "0": "79",
+    "1": "79"
+   },
+   "nutmeg_unobserved_right": "76",
+   "per_group_unobserved_right": "129",
+   "competence_r": "0.877"
+  },
+  {
+   "id": "s0.1_d0.4",
+   "record": "results/extension/datasets/s0.1_d0.4_seed1.json",
+   "record_sha256": "22a32ddeba446e0b23efda6d2c05e891e34bdb726fc0f393a349f72b9076a48a",
+   "spam": "0.1",
+   "div": "0.4",
+   "n_items": "500",
+   "observed": "342",
+   "unobserved": "158",
+   "nutmeg_observed_right": "337",
+   "per_group_observed_right": "338",
+   "nutmeg_only_right": "0",
+   "per_group_only_right": "1",
+   "nutmeg_unobserved_labels": {
+    "0": "0",
+    "1": "158"
+   },
+   "per_group_unobserved_labels": {
+    "0": "83",
+    "1": "75"
+   },
+   "nutmeg_unobserved_right": "76",
+   "per_group_unobserved_right": "95",
+   "competence_r": "0.882"
+  },
+  {
+   "id": "s0.1_d0.6",
+   "record": "results/extension/datasets/s0.1_d0.6_seed1.json",
+   "record_sha256": "f25a1e9f6c4ccf87f6f35e5a8a48eed4ecb8faf39263b97c742fe9f30329e335",
+   "spam": "0.1",
+   "div": "0.6",
+   "n_items": "500",
+   "observed": "342",
+   "unobserved": "158",
+   "nutmeg_observed_right": "338",
+   "per_group_observed_right": "338",
+   "nutmeg_only_right": "0",
+   "per_group_only_right": "0",
+   "nutmeg_unobserved_labels": {
+    "0": "158",
+    "1": "0"
+   },
+   "per_group_unobserved_labels": {
+    "0": "75",
+    "1": "83"
+   },
+   "nutmeg_unobserved_right": "82",
+   "per_group_unobserved_right": "63",
+   "competence_r": "0.946"
+  },
+  {
+   "id": "s0.1_d0.8",
+   "record": "results/extension/datasets/s0.1_d0.8_seed1.json",
+   "record_sha256": "de244ba9d26d7707341431567d6e7ba2d656b3a2bd1733bf7ed744846a98e9b1",
+   "spam": "0.1",
+   "div": "0.8",
+   "n_items": "500",
+   "observed": "342",
+   "unobserved": "158",
+   "nutmeg_observed_right": "338",
+   "per_group_observed_right": "338",
+   "nutmeg_only_right": "0",
+   "per_group_only_right": "0",
+   "nutmeg_unobserved_labels": {
+    "0": "158",
+    "1": "0"
+   },
+   "per_group_unobserved_labels": {
+    "0": "79",
+    "1": "79"
+   },
+   "nutmeg_unobserved_right": "82",
+   "per_group_unobserved_right": "29",
+   "competence_r": "0.952"
+  },
+  {
+   "id": "s0.1_d1",
+   "record": "results/extension/datasets/s0.1_d1_seed1.json",
+   "record_sha256": "1b5aa1ee6f6b959cf3846e3acb015491c522d8a406bfcb5c1d16ffeed06a6171",
+   "spam": "0.1",
+   "div": "1.0",
+   "n_items": "500",
+   "observed": "342",
+   "unobserved": "158",
+   "nutmeg_observed_right": "338",
+   "per_group_observed_right": "338",
+   "nutmeg_only_right": "0",
+   "per_group_only_right": "0",
+   "nutmeg_unobserved_labels": {
+    "0": "0",
+    "1": "158"
+   },
+   "per_group_unobserved_labels": {
+    "0": "76",
+    "1": "82"
+   },
+   "nutmeg_unobserved_right": "76",
+   "per_group_unobserved_right": "0",
+   "competence_r": "0.947"
+  },
+  {
+   "id": "s0.25_d0",
+   "record": "results/extension/datasets/s0.25_d0_seed1.json",
+   "record_sha256": "d73dedd677941982559609cd7d94b545513ee3adfa5ec732a2e987cf7fd7b0b2",
+   "spam": "0.25",
+   "div": "0",
+   "n_items": "500",
+   "observed": "344",
+   "unobserved": "156",
+   "nutmeg_observed_right": "314",
+   "per_group_observed_right": "315",
+   "nutmeg_only_right": "1",
+   "per_group_only_right": "2",
+   "nutmeg_unobserved_labels": {
+    "0": "156",
+    "1": "0"
+   },
+   "per_group_unobserved_labels": {
+    "0": "72",
+    "1": "84"
+   },
+   "nutmeg_unobserved_right": "71",
+   "per_group_unobserved_right": "155",
+   "competence_r": "0.898"
+  },
+  {
+   "id": "s0.25_d0.2",
+   "record": "results/extension/datasets/s0.25_d0.2_seed1.json",
+   "record_sha256": "16e673a688b18860f8c46c6d63893b9201928cec699403a7c9dc3e0fa8ecb322",
+   "spam": "0.25",
+   "div": "0.2",
+   "n_items": "500",
+   "observed": "344",
+   "unobserved": "156",
+   "nutmeg_observed_right": "313",
+   "per_group_observed_right": "315",
+   "nutmeg_only_right": "0",
+   "per_group_only_right": "2",
+   "nutmeg_unobserved_labels": {
+    "0": "156",
+    "1": "0"
+   },
+   "per_group_unobserved_labels": {
+    "0": "70",
+    "1": "86"
+   },
+   "nutmeg_unobserved_right": "71",
+   "per_group_unobserved_right": "123",
+   "competence_r": "0.914"
+  },
+  {
+   "id": "s0.25_d0.4",
+   "record": "results/extension/datasets/s0.25_d0.4_seed1.json",
+   "record_sha256": "8e62804a0af3e84fdea1b61d57e972c0fe142ffc5d991440413118e8fef5ea32",
+   "spam": "0.25",
+   "div": "0.4",
+   "n_items": "500",
+   "observed": "344",
+   "unobserved": "156",
+   "nutmeg_observed_right": "312",
+   "per_group_observed_right": "315",
+   "nutmeg_only_right": "0",
+   "per_group_only_right": "3",
+   "nutmeg_unobserved_labels": {
+    "0": "156",
+    "1": "0"
+   },
+   "per_group_unobserved_labels": {
+    "0": "73",
+    "1": "83"
+   },
+   "nutmeg_unobserved_right": "71",
+   "per_group_unobserved_right": "100",
+   "competence_r": "0.915"
+  },
+  {
+   "id": "s0.25_d0.6",
+   "record": "results/extension/datasets/s0.25_d0.6_seed1.json",
+   "record_sha256": "0d88ec9a26bad212713e9b98fea404a4b9b35100c04ba8d8f8a29a12a3d3ea42",
+   "spam": "0.25",
+   "div": "0.6",
+   "n_items": "500",
+   "observed": "344",
+   "unobserved": "156",
+   "nutmeg_observed_right": "311",
+   "per_group_observed_right": "315",
+   "nutmeg_only_right": "0",
+   "per_group_only_right": "4",
+   "nutmeg_unobserved_labels": {
+    "0": "0",
+    "1": "156"
+   },
+   "per_group_unobserved_labels": {
+    "0": "84",
+    "1": "72"
+   },
+   "nutmeg_unobserved_right": "85",
+   "per_group_unobserved_right": "55",
+   "competence_r": "0.925"
+  },
+  {
+   "id": "s0.25_d0.8",
+   "record": "results/extension/datasets/s0.25_d0.8_seed1.json",
+   "record_sha256": "f38a036b2bf0ca935b324849d1fe1e5cfc106dc1c4fc4a14ef5a245fd5c30662",
+   "spam": "0.25",
+   "div": "0.8",
+   "n_items": "500",
+   "observed": "344",
+   "unobserved": "156",
+   "nutmeg_observed_right": "312",
+   "per_group_observed_right": "315",
+   "nutmeg_only_right": "1",
+   "per_group_only_right": "4",
+   "nutmeg_unobserved_labels": {
+    "0": "0",
+    "1": "156"
+   },
+   "per_group_unobserved_labels": {
+    "0": "87",
+    "1": "69"
+   },
+   "nutmeg_unobserved_right": "85",
+   "per_group_unobserved_right": "32",
+   "competence_r": "0.910"
+  },
+  {
+   "id": "s0.25_d1",
+   "record": "results/extension/datasets/s0.25_d1_seed1.json",
+   "record_sha256": "7e32de314baa5761ded952382afca85f0bf1b2c1e9fa8af03873db7eb2773ebd",
+   "spam": "0.25",
+   "div": "1.0",
+   "n_items": "500",
+   "observed": "344",
+   "unobserved": "156",
+   "nutmeg_observed_right": "312",
+   "per_group_observed_right": "315",
+   "nutmeg_only_right": "0",
+   "per_group_only_right": "3",
+   "nutmeg_unobserved_labels": {
+    "0": "0",
+    "1": "156"
+   },
+   "per_group_unobserved_labels": {
+    "0": "85",
+    "1": "71"
+   },
+   "nutmeg_unobserved_right": "85",
+   "per_group_unobserved_right": "0",
+   "competence_r": "0.905"
+  }
+ ],
+ "chart": {
+  "levels": [
+   "0",
+   "0.2",
+   "0.4",
+   "0.6",
+   "0.8",
+   "1.0"
+  ],
+  "datasets_per_level": "3",
+  "nutmeg": [
+   "0.814",
+   "0.817",
+   "0.817",
+   "0.821",
+   "0.822",
+   "0.827"
+  ],
+  "per_group": [
+   "0.977",
+   "0.919",
+   "0.861",
+   "0.781",
+   "0.723",
+   "0.665"
+  ]
+ },
+ "default_case": "s0.1_d0.2",
+ "compare_case": "s0.25_d0.2",
+ "data_sha256": "ff59c6523a7b8be56c15c729bee459640b809d92346216857c307d0798778f00"
+}

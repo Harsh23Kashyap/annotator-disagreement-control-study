@@ -1,0 +1,18 @@
+{
+  "base": "/",
+  "readySelector": "#app[data-ready]",
+  "retrySelector": "#retry",
+  "errorSelector": "#error",
+  "storageKeys": ["nutmeg-study-prefs"],
+  "steps": [
+    {"name": "select spam 0.25 divisiveness 0.6", "actions": [{"click": "[data-case='s0.25_d0.6']"}], "expect": [{"text": ["#case-selected-title", "Spam rate 0.25, divisiveness 0.6"]}, {"text": [".case.selected", "311 of 344"]}]},
+    {"name": "inspect evidence on unobserved items", "actions": [], "expect": [{"text": [".case.selected", "label 0 on 0, label 1 on 156; right on 85 of 156"]}]},
+    {"name": "compare with spam 0 divisiveness 0.6", "actions": [{"select": ["#compare", "s0_d0.6"]}], "expect": [{"text": ["#case-compared-title", "Spam rate 0, divisiveness 0.6"]}, {"text": [".case.compared", "345 of 345"]}]},
+    {"name": "open methods and limits", "actions": [{"click": "#methods-title"}], "expect": [{"visible": "text=The rerun was on the same machine only."}]},
+    {"name": "open chart table", "actions": [{"click": "details.inner > summary"}], "expect": [{"visible": "#chart-table table"}]}
+  ],
+  "motion": {"reducedExpect": [{"hidden": "#play"}], "play": "#play", "pausedExpect": [{"text": ["#playstate", "paused"]}]},
+  "colorSchemes": ["dark"],
+  "export": {"before": [{"click": "[data-case='s0.1_d0.4']"}], "trigger": "#export", "checker": "python3 website/tools/check_export.py {file}"},
+  "minTabStops": 12
+}

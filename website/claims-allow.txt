@@ -1,0 +1,6 @@
+# Numbers on the page that are citations, not results.
+# arXiv identifier of the paper, 2507.18890
+2507
+# Creative Commons license version, CC BY 4.0
+4.0
+2507.18890
